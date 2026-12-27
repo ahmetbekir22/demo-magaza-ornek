@@ -2,7 +2,7 @@
 
 Ürün kartı ve ürün detay sayfasına odaklanan küçük bir mağaza demosu. Next.js, React ve TypeScript ile yazıldı.
 
-**Canlı link:** https://rafta-online-shopping.vercel.app
+**Canlı link:** https://demo-magaza-ornek.vercel.app
 
 ![Liste sayfası](docs/ekran/liste.png)
 
