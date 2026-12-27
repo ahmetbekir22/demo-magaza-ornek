@@ -1,4 +1,4 @@
-# Rafta
+# Demo Mağaza
 
 Ürün kartı ve ürün detay sayfasına odaklanan küçük bir mağaza demosu. Next.js, React ve TypeScript ile yazıldı.
 

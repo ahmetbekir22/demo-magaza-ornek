@@ -4,7 +4,7 @@ import { apiEndpoints } from "@/lib/api-docs";
 
 export const metadata: Metadata = {
   title: "API dokümanı",
-  description: "Rafta API uçları, parametreleri ve canlı deneme",
+  description: "Demo Mağaza API uçları, parametreleri ve canlı deneme",
 };
 
 export default function ApiDocsPage() {

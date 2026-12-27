@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <main>
       <MessagePage
-        title="Bu sayfa rafta yok"
+        title="Bu sayfa bulunamadı"
         description="Adres yanlış olabilir ya da sayfa henüz hazır değildir."
       >
         <Link href="/" className={primaryButton}>

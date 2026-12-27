@@ -9,8 +9,8 @@ import {
 
 // Okuma her yerde, yazma yalnızca route handler içinde çalışır.
 
-const CART_COOKIE = "rafta_sepet";
-const FAVORITES_COOKIE = "rafta_favoriler";
+const CART_COOKIE = "demo_sepet";
+const FAVORITES_COOKIE = "demo_favoriler";
 
 const COOKIE_OPTIONS = {
   httpOnly: true,

@@ -11,7 +11,7 @@ const openSans = Open_Sans({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Rafta", template: "%s | Rafta" },
+  title: { default: "Demo Mağaza", template: "%s | Demo Mağaza" },
   description: "Ürün kartı ve ürün detay sayfası demosu",
 };
 

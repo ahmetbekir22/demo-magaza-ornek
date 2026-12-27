@@ -9,7 +9,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-8 px-3 py-8 sm:grid-cols-[2fr_1fr_1fr] sm:px-6">
         <div>
           <p className="text-xl leading-none font-extrabold tracking-tighter">
-            rafta
+            demo mağaza
           </p>
           <p className="mt-3 max-w-sm text-muted">
             Ürün kartı ve ürün detay sayfası için hazırlanmış bir çalışma. Ödeme

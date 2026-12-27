@@ -25,9 +25,9 @@ export async function SiteHeader() {
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-4 gap-y-2 px-3 py-2.5 sm:flex-nowrap sm:gap-x-10 sm:px-6 sm:py-4">
         <Link
           href="/"
-          className="text-3xl leading-none font-extrabold tracking-tighter"
+          className="text-2xl leading-none font-extrabold tracking-tighter sm:text-3xl"
         >
-          <span className="border-b-4 border-cobalt">rafta</span>
+          <span className="border-b-4 border-cobalt">demo mağaza</span>
         </Link>
         <div className="max-sm:order-last max-sm:w-full sm:max-w-2xl sm:flex-1">
           <Suspense>

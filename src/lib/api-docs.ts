@@ -286,7 +286,7 @@ export function buildOpenApiDocument() {
   return {
     openapi: "3.1.0",
     info: {
-      title: "Rafta API",
+      title: "Demo Mağaza API",
       version: "1.0.0",
       description:
         "Demo mağazanın API'si. Tutarlar kuruş cinsinden tam sayıdır. Hatalar her zaman { error } gövdesiyle döner.",
