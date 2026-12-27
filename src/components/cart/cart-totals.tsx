@@ -5,7 +5,7 @@ export function CartTotals({ cart }: { cart: CartResponse }) {
   return (
     <section
       aria-labelledby="ozet"
-      className="rounded-md border border-line p-4 lg:sticky lg:top-4"
+      className="rounded-2xl border border-line/70 p-5 shadow-card lg:sticky lg:top-4"
     >
       <h2 id="ozet" className="font-semibold">
         Sipariş özeti

@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import { Open_Sans } from "next/font/google";
+import { Poppins } from "next/font/google";
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import "./globals.css";
 
-const openSans = Open_Sans({
+const poppins = Poppins({
   subsets: ["latin", "latin-ext"],
-  variable: "--font-open-sans",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-poppins",
 });
 
 export const metadata: Metadata = {
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="tr" className={openSans.variable}>
+    <html lang="tr" className={poppins.variable}>
       <body className="flex min-h-dvh flex-col bg-white font-sans text-ink antialiased">
         <a
           href="#icerik"

@@ -78,8 +78,11 @@ export default async function ProductPage({ params, searchParams }: Props) {
         priceLabel={formatPrice(product.price)}
         heading={
           <div>
-            <h1 className="text-lg leading-7">
-              <span className="font-bold">{product.brand}</span> {product.name}
+            <h1 className="text-lg leading-7 font-semibold md:text-2xl md:leading-8">
+              <span className="block text-sm leading-5 text-accent">
+                {product.brand}{" "}
+              </span>
+              {product.name}
             </h1>
             <a href="#yorumlar" className="mt-1 inline-block hover:underline">
               <RatingLine rating={item.rating} />
@@ -114,7 +117,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
             <li key={href}>
               <a
                 href={href}
-                className="block border-b-3 border-transparent py-3 hover:border-cobalt"
+                className="block border-b-3 border-transparent py-3 hover:border-accent"
               >
                 {label}
               </a>
@@ -133,7 +136,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
         </h2>
         <div className="mt-3 grid gap-6 md:grid-cols-2 md:gap-12">
           <p className="leading-6">{product.description}</p>
-          <ul className="grid gap-px overflow-hidden rounded border border-line bg-line">
+          <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line">
             {product.features.map((feature) => (
               <li key={feature} className="bg-white px-3 py-2.5 even:bg-mist">
                 {feature}

@@ -25,7 +25,7 @@ export function LinkSelect({
           );
           if (selected) router.push(selected.href, { scroll: false });
         }}
-        className="h-10 min-w-0 rounded border border-line bg-white px-2 font-semibold max-sm:h-11 max-sm:w-full"
+        className="h-10 min-w-0 rounded-full border border-line bg-white pr-9 pl-4 shadow-card font-semibold max-sm:h-11 max-sm:w-full"
       >
         {options.map((option) => (
           <option key={option.value} value={option.value}>

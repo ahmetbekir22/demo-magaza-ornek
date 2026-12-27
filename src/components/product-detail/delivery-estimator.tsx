@@ -49,7 +49,7 @@ export function DeliveryEstimator({
   return (
     <section
       aria-labelledby="teslimat"
-      className="rounded-md border border-line p-3 text-sm"
+      className="rounded-2xl border border-line/70 p-4 shadow-card text-sm"
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 id="teslimat" className="font-semibold">
@@ -68,7 +68,7 @@ export function DeliveryEstimator({
               );
               if (next) void load(next);
             }}
-            className="h-11 rounded border border-line bg-white px-2 font-semibold"
+            className="h-11 rounded-full border border-line bg-white pr-9 pl-4 font-semibold"
           >
             {CITY_SLUGS.map((item) => (
               <option key={item} value={item}>
@@ -85,7 +85,7 @@ export function DeliveryEstimator({
           <button
             type="button"
             onClick={() => load(city)}
-            className="font-semibold text-cobalt underline"
+            className="font-semibold text-accent underline"
           >
             Tekrar dene
           </button>

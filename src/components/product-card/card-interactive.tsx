@@ -44,7 +44,7 @@ export function CardInteractive({
   const href = productHref(product.slug, { color: color.slug });
 
   return (
-    <article className="flex h-full flex-col rounded-md border border-line bg-white transition-shadow hover:shadow-[0_2px_12px_rgb(20_33_61/0.14)]">
+    <article className="flex h-full flex-col rounded-2xl border border-line/70 bg-white shadow-card transition-shadow hover:shadow-lift">
       <div className="relative">
         <CardGallery
           // Renk değişince galeri ilk görselden başlar.
@@ -105,7 +105,7 @@ function CardBadges({
   fastDelivery: boolean;
 }) {
   const badge =
-    "rounded-sm px-1.5 py-1 text-[0.6875rem] leading-none font-bold";
+    "rounded-full px-2 py-1 text-[0.6875rem] leading-none font-bold";
   return (
     <div className="pointer-events-none absolute top-2 left-2 flex flex-col items-start gap-1">
       {status.kind === "sold_out" && (

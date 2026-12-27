@@ -22,4 +22,4 @@ export function MessagePage({
 }
 
 export const primaryButton =
-  "inline-flex h-11 items-center justify-center rounded bg-cobalt px-5 font-bold text-white hover:bg-cobalt-dark";
+  "inline-flex h-11 items-center justify-center rounded-full bg-accent px-5 font-bold text-white hover:bg-accent-dark";

@@ -50,7 +50,7 @@ export function ColorPicker({
               <span
                 aria-hidden="true"
                 style={{ backgroundColor: color.hex }}
-                className="relative size-4.5 overflow-hidden rounded-full border border-ink/30 ring-offset-2 peer-checked:ring-2 peer-checked:ring-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4 peer-focus-visible:outline-cobalt"
+                className="relative size-4.5 overflow-hidden rounded-full border border-ink/30 ring-offset-2 peer-checked:ring-2 peer-checked:ring-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4 peer-focus-visible:outline-accent"
               >
                 {soldOut && (
                   <span className="absolute top-1/2 -left-1 h-0.5 w-7 -translate-y-1/2 -rotate-45 bg-white shadow-[0_0_0_1px_var(--color-ink)]" />
@@ -79,7 +79,7 @@ function ColorImage({
   return (
     <span
       aria-hidden="true"
-      className="block overflow-hidden rounded border-2 border-line peer-checked:border-cobalt peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-cobalt hover:border-muted"
+      className="block overflow-hidden rounded-xl border-2 border-line peer-checked:border-accent peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent hover:border-muted"
     >
       {image && (
         <Image

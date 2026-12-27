@@ -12,13 +12,13 @@ export function CategoryNav() {
 
   return (
     <nav aria-label="Kategoriler">
-      <ul className="flex gap-8 text-sm font-semibold">
+      <ul className="flex gap-8 text-sm font-medium">
         {CATEGORY_SLUGS.map((slug) => (
           <li key={slug}>
             <Link
               href={listHref({ kategori: slug })}
               aria-current={onList && current === slug ? "page" : undefined}
-              className="block border-b-3 border-transparent py-2 hover:border-cobalt aria-[current]:border-cobalt aria-[current]:text-cobalt"
+              className="block border-b-3 border-transparent py-2 hover:border-accent aria-[current]:border-accent aria-[current]:text-accent"
             >
               {CATEGORY_LABELS[slug]}
             </Link>

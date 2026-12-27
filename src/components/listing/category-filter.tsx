@@ -25,10 +25,10 @@ export function CategoryFilter({
             <Link
               href={href}
               aria-current={current === slug ? "true" : undefined}
-              className="flex justify-between rounded px-2 py-2 hover:bg-mist aria-[current]:bg-mist aria-[current]:font-bold"
+              className="flex justify-between group rounded-full px-3 py-2 hover:bg-mist aria-[current]:bg-ink aria-[current]:font-semibold aria-[current]:text-white"
             >
               {label}
-              <span className="font-normal text-muted tabular-nums">
+              <span className="font-normal text-muted tabular-nums group-aria-[current]:text-white/80">
                 {count}
                 <span className="sr-only"> ürün</span>
               </span>

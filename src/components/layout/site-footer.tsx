@@ -2,15 +2,14 @@ import Link from "next/link";
 import { CATEGORY_LABELS } from "@/lib/catalog";
 import { CATEGORY_SLUGS } from "@/lib/types";
 import { listHref } from "@/lib/urls";
+import { Logo } from "./logo";
 
 export function SiteFooter() {
   return (
     <footer className="mt-14 border-t border-line bg-mist text-sm">
       <div className="mx-auto grid max-w-7xl gap-8 px-3 py-8 sm:grid-cols-[2fr_1fr_1fr] sm:px-6">
         <div>
-          <p className="text-xl leading-none font-extrabold tracking-tighter">
-            demo mağaza
-          </p>
+          <Logo className="h-8 w-auto" />
           <p className="mt-3 max-w-sm text-muted">
             Ürün kartı ve ürün detay sayfası için hazırlanmış bir çalışma. Ödeme
             alınmaz, sipariş oluşmaz.

@@ -20,7 +20,7 @@ export default function ApiDocsPage() {
       <p className="mt-2">
         <a
           href="/api/openapi.json"
-          className="font-semibold text-cobalt underline"
+          className="font-semibold text-accent underline"
         >
           OpenAPI 3.1 dosyası
         </a>

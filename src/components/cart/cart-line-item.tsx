@@ -88,7 +88,7 @@ export function CartLineItem({
           <div
             role="group"
             aria-label={`${line.name} adedi`}
-            className="flex items-center rounded-md border border-line"
+            className="flex items-center rounded-full border border-line"
           >
             <StepButton
               label="Adedi azalt"
@@ -166,7 +166,7 @@ function StepButton({
       onClick={() => {
         if (!disabled) onClick();
       }}
-      className="grid size-11 place-items-center rounded-md hover:bg-mist aria-disabled:cursor-not-allowed aria-disabled:text-muted aria-disabled:opacity-50 aria-disabled:hover:bg-transparent"
+      className="grid size-11 place-items-center rounded-full hover:bg-mist aria-disabled:cursor-not-allowed aria-disabled:text-muted aria-disabled:opacity-50 aria-disabled:hover:bg-transparent"
     >
       {children}
     </button>

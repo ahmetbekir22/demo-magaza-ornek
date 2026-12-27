@@ -49,7 +49,7 @@ export function QuickAdd({
       <button
         type="button"
         disabled
-        className="h-10 w-full rounded bg-mist text-sm font-bold text-muted"
+        className="h-10 w-full rounded-full bg-mist text-sm font-bold text-muted"
       >
         {productSoldOut ? "Tükendi" : "Bu renk tükendi"}
       </button>
@@ -67,7 +67,7 @@ export function QuickAdd({
           onKeyDown={(event) => {
             if (event.key === "Escape") closePanel();
           }}
-          className="absolute inset-x-0 bottom-0 z-10 rounded-md border border-ink bg-white p-2 shadow-lg"
+          className="absolute inset-x-0 bottom-0 z-10 rounded-2xl border border-line bg-white p-2 shadow-lg"
         >
           <div className="flex items-center justify-between pl-1">
             <p className="text-sm font-semibold">Beden seç</p>
@@ -75,7 +75,7 @@ export function QuickAdd({
               type="button"
               onClick={closePanel}
               aria-label="Beden seçimini kapat"
-              className="grid size-9 place-items-center rounded-md hover:bg-mist"
+              className="grid size-9 place-items-center rounded-full hover:bg-mist"
             >
               <CloseIcon className="size-4" />
             </button>
@@ -93,7 +93,7 @@ export function QuickAdd({
                     ? `${size}, tükendi`
                     : `${size} beden, sepete ekle`
                 }
-                className="h-10 rounded-md border border-line text-sm font-semibold enabled:hover:border-cobalt enabled:hover:text-cobalt disabled:bg-mist disabled:text-muted disabled:line-through"
+                className="h-10 rounded-full border border-line text-sm font-semibold enabled:hover:border-accent enabled:hover:text-accent disabled:bg-mist disabled:text-muted disabled:line-through"
               >
                 {size}
               </button>
@@ -122,7 +122,7 @@ export function QuickAdd({
             addSize(NO_SIZE);
           }
         }}
-        className={`h-10 w-full rounded border text-sm font-bold ${feedback?.kind === "added" ? "border-saving bg-saving text-white" : "border-cobalt text-cobalt hover:bg-cobalt hover:text-white"}`}
+        className={`h-10 w-full rounded-full border text-sm font-bold ${feedback?.kind === "added" ? "border-saving bg-saving text-white" : "border-accent text-accent hover:bg-accent hover:text-white"}`}
       >
         {pending
           ? "Ekleniyor"

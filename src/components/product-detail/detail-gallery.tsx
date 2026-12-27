@@ -47,7 +47,7 @@ export function DetailGallery({
           onPointerLeave={() => setZoomOrigin(null)}
           // Fare ve dokunma için kısayol; klavye sağ alttaki düğmeyi kullanır.
           onClick={() => setFullscreen(true)}
-          className="flex aspect-5/6 cursor-zoom-in sm:aspect-3/4 snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-md border border-line bg-mist scrollbar-none"
+          className="flex aspect-5/6 cursor-zoom-in sm:aspect-3/4 snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-2xl border border-line bg-mist scrollbar-none"
         >
           {images.map((image, index) => (
             <div
@@ -76,7 +76,7 @@ export function DetailGallery({
         </div>
         <p
           aria-hidden="true"
-          className="pointer-events-none absolute bottom-3 left-3 rounded bg-white/90 px-2 py-1 text-sm leading-none font-medium tabular-nums"
+          className="pointer-events-none absolute bottom-3 left-3 rounded-full bg-white/90 px-2 py-1 text-sm leading-none font-medium tabular-nums"
         >
           {active + 1} / {images.length}
         </p>

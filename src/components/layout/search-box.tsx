@@ -8,7 +8,7 @@ export function SearchBox() {
   const search = useSearchParams().get("ara") ?? "";
 
   return (
-    <Form action="/" role="search" className="flex">
+    <Form action="/" role="search" className="relative">
       <input
         // Adres değişince (ör. "Tüm ürünleri göster") kutu da yenilenir.
         key={search}
@@ -18,12 +18,12 @@ export function SearchBox() {
         maxLength={100}
         aria-label="Ürün ara"
         placeholder="Ürün, marka veya renk ara"
-        className="h-11 min-w-0 flex-1 rounded-l border border-r-0 border-ink/40 bg-white px-3 text-base placeholder:text-muted sm:text-sm"
+        className="h-12 w-full text-ellipsis rounded-full border border-line bg-white pr-16 pl-5 text-base shadow-card placeholder:text-muted sm:text-sm"
       />
       <button
         type="submit"
         aria-label="Ara"
-        className="grid h-11 w-13 shrink-0 place-items-center rounded-r bg-cobalt text-white hover:bg-cobalt-dark"
+        className="absolute inset-y-1 right-1 grid w-12 place-items-center rounded-full bg-accent text-white hover:bg-accent-dark"
       >
         <SearchIcon />
       </button>

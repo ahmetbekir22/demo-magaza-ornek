@@ -17,7 +17,7 @@ type Result =
   | { kind: "failed" };
 
 const fieldClass =
-  "h-10 w-full rounded border border-line bg-white px-2 text-sm";
+  "h-10 w-full rounded-xl border border-line bg-white px-2 text-sm";
 
 function buildUrl(path: string, params: Param[], values: FormData): string {
   let url = path;
@@ -130,14 +130,14 @@ export function TryPanel({
             defaultValue={initialBody}
             rows={4}
             spellCheck={false}
-            className="w-full rounded border border-line p-2 font-mono text-sm"
+            className="w-full rounded-xl border border-line p-2 font-mono text-sm"
           />
         </label>
       )}
       <button
         type="submit"
         aria-disabled={pending}
-        className="mt-3 h-10 rounded bg-cobalt px-5 text-sm font-semibold text-white hover:bg-cobalt-dark"
+        className="mt-3 h-10 rounded-full bg-accent px-5 text-sm font-semibold text-white hover:bg-accent-dark"
       >
         {pending ? "Gönderiliyor" : "İsteği gönder"}
       </button>
@@ -166,7 +166,7 @@ export function TryPanel({
           tabIndex={0}
           role="region"
           aria-label={`${title}, yanıt gövdesi`}
-          className="mt-2 max-h-96 overflow-auto rounded bg-mist p-3 text-xs"
+          className="mt-2 max-h-96 overflow-auto rounded-xl bg-mist p-3 text-xs"
         >
           {result.body}
         </pre>

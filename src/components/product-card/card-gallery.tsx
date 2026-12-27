@@ -48,7 +48,7 @@ export function CardGallery({
         // Ok tuşlarını saran bağlantı dinler; şerit ayrı bir sekme durağı olmasın.
         tabIndex={-1}
         onScroll={handleScroll}
-        className={`flex aspect-3/4 snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-t-md bg-mist scrollbar-none ${dimmed ? "opacity-55" : ""}`}
+        className={`flex aspect-3/4 snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-t-2xl bg-mist scrollbar-none ${dimmed ? "opacity-55" : ""}`}
       >
         {images.map((image, index) => (
           <Image
@@ -63,12 +63,12 @@ export function CardGallery({
           />
         ))}
       </span>
-      {/* Rafın kenarı: her parça bir görsel, dolu olan gösterilen görsel. */}
-      <span aria-hidden="true" className="flex gap-0.5 pt-0.5">
+      {/* Her parça bir görsel, dolu olan gösterilen görsel. */}
+      <span aria-hidden="true" className="flex gap-1 px-2.5 pt-2">
         {images.map((image, index) => (
           <span
             key={image.src}
-            className={`h-0.5 flex-1 ${index === active ? "bg-ink" : "bg-line"}`}
+            className={`h-1 flex-1 rounded-full ${index === active ? "bg-accent" : "bg-line"}`}
           />
         ))}
       </span>

@@ -107,7 +107,7 @@ export function ProductDetail({
     ? "bg-mist text-muted"
     : feedback?.kind === "added"
       ? "bg-saving text-white"
-      : "bg-cobalt text-white hover:bg-cobalt-dark";
+      : "bg-accent text-white hover:bg-accent-dark";
 
   return (
     <div className="grid grid-cols-1 items-start gap-x-6 gap-y-4 md:grid-cols-2 md:grid-rows-[auto_auto_1fr] lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)_17rem] lg:grid-rows-[auto_1fr] lg:gap-x-8">
@@ -123,7 +123,9 @@ export function ProductDetail({
       </div>
 
       <div className="min-w-0 space-y-4 text-sm md:col-start-2">
-        <div className="rounded-md border border-line p-3">{price}</div>
+        <div className="rounded-2xl border border-line/70 p-4 shadow-card">
+          {price}
+        </div>
 
         <div>
           <p>
@@ -161,7 +163,7 @@ export function ProductDetail({
             <button
               {...buttonProps}
               ref={mainButton}
-              className={`h-13 min-w-0 flex-1 rounded font-bold ${buttonColor}`}
+              className={`h-13 min-w-0 flex-1 rounded-full font-bold ${buttonColor}`}
             />
             <FavoriteButton
               slug={product.slug}
@@ -202,7 +204,7 @@ export function ProductDetail({
         >
           <button
             {...buttonProps}
-            className={`h-11 shrink-0 rounded-md px-4 text-sm font-semibold sm:px-8 ${buttonColor}`}
+            className={`h-11 shrink-0 rounded-full px-4 text-sm font-semibold sm:px-8 ${buttonColor}`}
           />
         </StickyBar>
       )}

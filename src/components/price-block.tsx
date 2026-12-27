@@ -17,7 +17,7 @@ export function PriceBlock({
       <div className="flex flex-wrap items-center gap-x-2">
         {percent > 0 && (
           <span
-            className={`rounded-sm bg-deal font-bold text-white ${large ? "px-2 py-1 text-base" : "px-1 py-0.5 text-xs"}`}
+            className={`rounded-md bg-deal font-bold text-white ${large ? "px-2 py-1 text-base" : "px-1 py-0.5 text-xs"}`}
           >
             %{percent}
             <span className="sr-only"> indirim</span>

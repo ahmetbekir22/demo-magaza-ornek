@@ -3,6 +3,7 @@ import {
   CategoryFilter,
   type CategoryOption,
 } from "@/components/listing/category-filter";
+import { HeroBanner } from "@/components/listing/hero-banner";
 import { LinkSelect } from "@/components/listing/link-select";
 import { ProductGrid } from "@/components/listing/product-grid";
 import { MessagePage, primaryButton } from "@/components/message-page";
@@ -54,6 +55,9 @@ export default async function ListPage({ searchParams }: Props) {
 
   return (
     <main className="mx-auto max-w-7xl px-3 py-4 sm:px-6 sm:py-6">
+      {!query.ara && !query.kategori && !query.sirala && (
+        <HeroBanner slug="keten-gomlek" />
+      )}
       <div className="grid gap-6 lg:grid-cols-[12rem_1fr] lg:gap-8">
         <CategoryFilter options={categories} current={query.kategori} />
 

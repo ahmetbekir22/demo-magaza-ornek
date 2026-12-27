@@ -130,7 +130,7 @@ export function ReviewSection({
                     );
                     if (sort) changeFilter({ ...filter, sort });
                   }}
-                  className="h-11 rounded-md border border-line bg-white px-2 font-medium"
+                  className="h-11 rounded-full border border-line bg-white pr-9 pl-4 font-medium"
                 >
                   {REVIEW_SORT_OPTIONS.map((option) => (
                     <option key={option} value={option}>
@@ -147,7 +147,7 @@ export function ReviewSection({
                 <button
                   type="button"
                   onClick={() => changeFilter({ ...filter, rating: undefined })}
-                  className="font-semibold text-cobalt underline"
+                  className="font-semibold text-accent underline"
                 >
                   Bütün yorumları göster
                 </button>
@@ -170,7 +170,7 @@ export function ReviewSection({
                 <button
                   type="button"
                   onClick={() => load(filter, failedPage.current)}
-                  className="font-semibold text-cobalt underline"
+                  className="font-semibold text-accent underline"
                 >
                   Tekrar dene
                 </button>
@@ -184,7 +184,7 @@ export function ReviewSection({
                 onClick={() => {
                   if (status === "ready") void load(filter, list.page + 1);
                 }}
-                className="mt-4 h-11 w-full rounded-md border border-ink font-semibold hover:bg-mist"
+                className="mt-4 h-11 w-full rounded-full border border-ink font-semibold hover:bg-mist"
               >
                 {status === "loading" ? "Yükleniyor" : "Daha fazla göster"}
               </button>

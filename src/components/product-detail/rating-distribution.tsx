@@ -37,7 +37,7 @@ export function RatingDistribution({
                 onClick={() =>
                   onSelect(selected === rating ? undefined : rating)
                 }
-                className="flex h-10 w-full items-center gap-2 rounded-md px-2 text-sm enabled:hover:bg-mist disabled:text-muted aria-pressed:bg-ink aria-pressed:text-white aria-pressed:hover:bg-ink"
+                className="flex h-10 w-full items-center gap-2 rounded-full px-3 text-sm enabled:hover:bg-mist disabled:text-muted aria-pressed:bg-ink aria-pressed:text-white aria-pressed:hover:bg-ink"
               >
                 <span className="w-3 font-semibold tabular-nums">
                   {rating}

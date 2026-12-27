@@ -5,7 +5,7 @@ export default function Loading() {
         Sepet yükleniyor
       </p>
       <div aria-hidden="true" className="motion-safe:animate-pulse">
-        <div className="h-8 w-32 rounded bg-mist" />
+        <div className="h-8 w-32 rounded-xl bg-mist" />
         <div className="mt-6 grid gap-8 lg:grid-cols-[1fr_20rem] lg:gap-12">
           <div className="space-y-4">
             <div className="h-32 bg-mist" />

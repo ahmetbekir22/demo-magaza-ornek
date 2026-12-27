@@ -99,4 +99,4 @@ Hatalar `{ "error": "Türkçe mesaj" }` gövdesiyle döner: geçersiz istek 400,
 
 ## Görseller ve içerik
 
-Ürün görselleri bu proje için çizilmiş SVG'lerdir; `node scripts/generate-images.mts` ile üretilir, dış kaynak kullanılmamıştır. Yazı tipi Open Sans'tır (SIL Open Font License). Ürünler, markalar ve yorumlar kurgusaldır.
+Ürün görselleri bu proje için çizilmiş SVG'lerdir; `node scripts/generate-images.mts` ile üretilir, dış kaynak kullanılmamıştır. Yazı tipi Poppins'tir (SIL Open Font License). Ürünler, markalar ve yorumlar kurgusaldır.

@@ -34,14 +34,14 @@ export function EndpointSection({ endpoint }: { endpoint: ApiEndpoint }) {
     <section
       id={endpoint.id}
       aria-labelledby={headingId}
-      className="scroll-mt-4 rounded-md border border-line"
+      className="scroll-mt-4 rounded-2xl border border-line"
     >
       <div className="border-b border-line p-4">
         <h2 id={headingId} className="text-lg font-bold">
           {endpoint.summary}
         </h2>
         <p className="mt-1 font-mono text-sm break-all">
-          <span className="font-bold text-cobalt">{endpoint.method}</span>{" "}
+          <span className="font-bold text-accent">{endpoint.method}</span>{" "}
           {endpoint.path}
         </p>
         <p className="mt-2 max-w-prose text-sm text-muted">
@@ -87,14 +87,14 @@ export function EndpointSection({ endpoint }: { endpoint: ApiEndpoint }) {
           ))}
         </ul>
         <details className="mt-3">
-          <summary className="cursor-pointer font-semibold text-cobalt">
+          <summary className="cursor-pointer font-semibold text-accent">
             Örnek yanıt
           </summary>
           <pre
             tabIndex={0}
             role="region"
             aria-label={`${endpoint.summary}, örnek yanıt`}
-            className="mt-2 max-h-80 overflow-auto rounded bg-mist p-3 text-xs"
+            className="mt-2 max-h-80 overflow-auto rounded-xl bg-mist p-3 text-xs"
           >
             {JSON.stringify(endpoint.response.example(), null, 2)}
           </pre>
