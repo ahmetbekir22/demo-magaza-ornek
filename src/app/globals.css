@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-open-sans), system-ui, sans-serif;
+
+  --color-ink: #14213d;
+  --color-muted: #566179;
+  --color-line: #dfe3ea;
+  --color-mist: #f3f4f6;
+  --color-cobalt: #1f4fd8;
+  --color-cobalt-dark: #173fb0;
+  --color-saving: #0b6e47;
+  --color-warning: #a33d0b;
+  --color-deal: #c4162f;
+  --color-star: #f0a30a;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-cobalt);
+    outline-offset: 2px;
+  }
+
+  /* Tam ekran galeri açıkken arkadaki sayfa kaymaz. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  /* Sabit çubuk sayfanın sonunu örtmesin. */
+  body:has([data-sticky-bar]) {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+  }
+
+  button:not(:disabled),
+  select,
+  label:has(input[type="radio"]) {
+    cursor: pointer;
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
