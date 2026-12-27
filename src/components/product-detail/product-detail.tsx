@@ -110,15 +110,19 @@ export function ProductDetail({
       : "bg-cobalt text-white hover:bg-cobalt-dark";
 
   return (
-    <div className="grid items-start gap-6 md:grid-cols-2 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)_17rem] lg:gap-8">
-      <DetailGallery
-        key={color.slug}
-        images={color.images}
-        label={`${product.name}, ${color.name}`}
-      />
+    <div className="grid grid-cols-1 items-start gap-x-6 gap-y-4 md:grid-cols-2 md:grid-rows-[auto_auto_1fr] lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)_17rem] lg:grid-rows-[auto_1fr] lg:gap-x-8">
+      {/* Dar ekranda ad görselin üstündedir ki ilk ekranda görünsün. */}
+      <div className="min-w-0 md:col-start-2">{heading}</div>
 
-      <div className="min-w-0 space-y-4 text-sm">
-        {heading}
+      <div className="min-w-0 md:col-start-1 md:row-span-3 md:row-start-1 lg:row-span-2 lg:row-start-1">
+        <DetailGallery
+          key={color.slug}
+          images={color.images}
+          label={`${product.name}, ${color.name}`}
+        />
+      </div>
+
+      <div className="min-w-0 space-y-4 text-sm md:col-start-2">
         <div className="rounded-md border border-line p-3">{price}</div>
 
         <div>
@@ -178,7 +182,7 @@ export function ProductDetail({
       </div>
 
       {!soldOut && (
-        <div className="min-w-0 md:col-start-2 lg:col-start-auto">
+        <div className="min-w-0 md:col-start-2 lg:col-start-3 lg:row-span-2 lg:row-start-1">
           {delivery}
         </div>
       )}
