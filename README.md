@@ -17,7 +17,8 @@
 ### Ürün kartı
 - Fare, dokunma ve ok tuşlarıyla görsel değiştirme, kaçıncı görsel olduğunu gösteren çizgi
 - Görseli, stoğu ve detay linkini değiştiren renk seçenekleri
-- Favori, puan ve yorum sayısı
+- Favori butonu ve Favorilerim sayfası
+- Puan ve yorum sayısı
 - Eski fiyat, indirim oranı, son 30 günün en düşük fiyatı, sepette indirim
 - "Hızlı teslimat", "Son 3 ürün" ve "Tükendi" durumları
 - Kart içinde beden seçimiyle hızlı sepete ekleme

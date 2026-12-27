@@ -26,6 +26,7 @@ export function SiteFooter() {
           title="Site"
           links={[
             { label: "Tüm ürünler", href: "/" },
+            { label: "Favorilerim", href: "/favoriler" },
             { label: "Sepetim", href: "/sepet" },
             { label: "API dokümanı", href: "/api-docs" },
           ]}
